@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uip"]={"uipao":[6355,143878],"uipung":[6431],"uipau":[9346],"uipng":[148538],"uipun":[149716,759],"uipru":[241919]};

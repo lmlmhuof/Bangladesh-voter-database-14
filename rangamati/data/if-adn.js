@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adn"]={"adngmuni":[131046],"adng":[140152,17613,9799]};

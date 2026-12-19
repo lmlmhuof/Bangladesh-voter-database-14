@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pib"]={"pibinika":[12180]};

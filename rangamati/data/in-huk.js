@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:huk"]={"hukja":[11483,157414],"huka":[57546],"hukje":[88961],"huksu":[154637],"hukum":[281490],"huk":[311213],"hukonu":[343228]};

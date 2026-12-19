@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasang":[9279],"tasja":[12183,5,353],"tasjamuni":[12647],"tasaong":[64332],"tasaduk":[69891,626,2108],"tasen":[92006],"taser":[128209,26262,2980],"tasaha":[156911],"tasem":[199958],"tasur":[210934],"tasjomuni":[226189],"tasum":[249937,8546],"tasu":[251006],"tasoa":[271279],"tasara":[278921],"taso":[283028]};

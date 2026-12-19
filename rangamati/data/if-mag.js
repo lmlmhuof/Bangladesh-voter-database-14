@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mag"]={"magunja":[53840],"magorokja":[116279],"magana":[137095,4,145,3529],"magani":[138397],"magjau":[196848],"magju":[379435],"magan":[385951]};

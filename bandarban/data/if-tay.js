@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tay"]={"taya":[78940,69,378,639,330,203056,69],"tayoj":[116095],"tayang":[158374,60,90890],"tayuk":[282156]};

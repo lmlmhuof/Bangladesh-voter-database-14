@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ias"]={"iasasing":[95891,12,133]};

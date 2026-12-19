@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ini"]={"iniyng":[140527,122578],"inidoyaton":[262888,4,20,2,645]};

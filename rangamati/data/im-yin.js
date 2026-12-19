@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yin"]={"yingma":[93325,274],"yinuma":[177877,5,51,199591,2740],"yingesing":[196139],"yinusing":[376363,19,67,135,1235,292,132,23,791,8439,1435],"yinosapru":[379447],"yinupru":[380206,106]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ost"]={"ostomi":[60017],"ostin":[60632],"ostima":[112863,112785],"osterung":[263366,10119],"osti":[276777],"ost":[278742]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gid"]={"gidiba":[145529],"gide":[154484]};

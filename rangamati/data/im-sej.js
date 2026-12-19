@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sej"]={"sejega":[11866,110,50,2,129,544,41249],"sejeka":[41991],"sejakati":[56049],"sejau":[224455],"sejuyara":[281176,3424],"seju":[284783],"sejangbi":[326490,30657],"sejari":[328222],"sejoti":[370707],"sejagali":[405827],"sej":[409481]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yiy"]={"yiyisa":[16358,36823,211745],"yiyi":[61964,6764,14596,149725,46970,3383],"yiyiking":[127953],"yiyisang":[226324,697],"yiyimja":[233560,429,37583],"yiying":[284143]};

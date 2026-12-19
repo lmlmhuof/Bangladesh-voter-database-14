@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rio"]={"riongj":[218906,39],"riong":[252900,90,16,53]};

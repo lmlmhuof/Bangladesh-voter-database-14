@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kle"]={"klement":[50341,39,16424,17,192141],"kleng":[133842,14,2,152494],"kleong":[148720],"klem":[267347],"kle":[276699],"klen":[284579]};

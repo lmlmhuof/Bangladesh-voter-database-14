@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:thn"]={"thngobi":[44210,342589],"thng":[141643,476,244881],"thngliyanokim":[142044,81,50],"thngliyan":[142134],"thngngobi":[222777]};

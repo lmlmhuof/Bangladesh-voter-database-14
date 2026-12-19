@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tai"]={"tain":[45207,48,5023,776,196687,3249]};

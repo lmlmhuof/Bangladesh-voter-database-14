@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:joj"]={"jojuma":[8154],"jojeroma":[61582],"jojomala":[84800],"jojerung":[140719],"jojiya":[162168],"jojol":[214734],"jojer":[261664],"jojanopay":[264561]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sla"]={"slal":[235651,219]};

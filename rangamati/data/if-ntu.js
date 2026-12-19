@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ntu"]={"ntumjan":[12793],"ntumen":[13007],"ntumng":[332848]};

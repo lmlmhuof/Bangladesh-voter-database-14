@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ruy"]={"ruyel":[23844,221185],"ruyati":[40909,265,16212,327867],"ruyaya":[41447],"ruyatokima":[41784],"ruyajela":[54320],"ruyat":[92489,78],"ruyabi":[133574],"ruyal":[142094,134],"ruyeli":[232862],"ruya":[376434],"ruyada":[473285]};

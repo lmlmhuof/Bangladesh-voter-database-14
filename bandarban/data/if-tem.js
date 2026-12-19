@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"temiy":[19594],"temngsja":[85218],"temotriu":[244744],"temoyo":[257582]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uis"]={"uisau":[94601],"uisimng":[140121],"uisita":[178763],"uisi":[189999],"uisang":[191027],"uising":[224768],"uisara":[248653],"uisipru":[253891],"uisathui":[254474],"uisingmng":[254903],"uisingsing":[254952],"uisamng":[256251],"uisa":[377388],"uiseida":[388498],"uisoli":[452754,2545],"uisangpru":[462915]};

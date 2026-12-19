@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dsi"]={"dsing":[36936]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nge"]={"nget":[132197],"ngenusing":[249184],"ngeinu":[376113],"ngenupru":[377714]};

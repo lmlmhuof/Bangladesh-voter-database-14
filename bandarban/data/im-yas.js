@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yas"]={"yasathui":[22309],"yasangthui":[41862],"yasing":[68464,53272],"yasasing":[122315],"yase":[219747],"yasapru":[220661,519],"yasa":[220964],"yasingnu":[266708,26],"yasangu":[284358]};

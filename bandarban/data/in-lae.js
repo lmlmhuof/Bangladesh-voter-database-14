@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lae"]={"laesing":[70300,141809],"laes":[138603],"lae":[181254],"laeng":[238671,6787,24819,4210]};

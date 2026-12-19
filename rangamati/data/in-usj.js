@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usj"]={"usjangpru":[99124,121629,25620,140295],"usjangki":[134174],"usjaoma":[136569],"usjang":[180170],"usjan":[198948],"usjangma":[198982,49471,189,235220],"usjongma":[215204],"usjinu":[248839],"usjong":[370896],"usjngma":[386042],"usjoyesing":[453897]};

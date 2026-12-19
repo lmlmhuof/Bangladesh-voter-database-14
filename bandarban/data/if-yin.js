@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yin"]={"yinu":[19205],"ying":[64068]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ga"]={"ga":[12899,23795,30289,66089]};

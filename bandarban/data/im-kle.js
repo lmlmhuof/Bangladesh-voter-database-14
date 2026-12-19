@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kle"]={"kle":[244081],"klesa":[244120],"kleya":[245285],"kleokil":[256021,27024],"klemosing":[263730],"klem":[275149],"klen":[277898],"kleng":[286352],"klengsa":[286798,7,16,29]};

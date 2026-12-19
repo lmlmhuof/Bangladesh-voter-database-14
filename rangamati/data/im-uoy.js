@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uoy"]={"uoya":[124250,251274,5092]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:urd"]={"urdi":[83121],"urdu":[359281]};

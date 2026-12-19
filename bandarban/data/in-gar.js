@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gar"]={"gari":[13812,212374],"garama":[27990],"garot":[201016],"garogena":[273544]};

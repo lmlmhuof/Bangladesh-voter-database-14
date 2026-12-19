@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:puy"]={"puya":[40200,152014,2776],"puyasui":[177897],"puyngsingpru":[196627],"puyng":[196871,180841,4300],"puyan":[198091],"puyang":[199144],"puyngsipru":[219913,28602],"puyabi":[376045],"puyngapru":[379622],"puyngola":[381992]};

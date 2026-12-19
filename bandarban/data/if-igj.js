@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:igj"]={"igj":[82940,91079,63345,538],"igjopru":[237362,680]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pok"]={"pokoha":[8297],"pokota":[9031],"pokosa":[10071],"poksi":[11446,2439,44366],"pok":[31314,215219,18001],"pokomas":[42983],"pokula":[133265],"pokan":[177329],"pokosema":[226016],"pokose":[243877],"pokomase":[247515],"pokosoi":[247808],"pokang":[249954],"pokothan":[279969]};

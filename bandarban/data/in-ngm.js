@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngm"]={"ngma":[185045,61936],"ngmau":[196164],"ngmui":[268611]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uag"]={"uagaoyangsa":[374690]};

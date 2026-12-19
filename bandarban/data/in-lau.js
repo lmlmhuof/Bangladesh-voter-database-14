@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lau"]={"launi":[5416,144276],"lauli":[6033,8,1383,30,2149,168200],"laupre":[7414],"lau":[33531,5402,237359],"laukon":[45217],"lautui":[133946],"lausing":[185399,15545],"laukjosing":[200996],"laume":[201038,10189],"laukosing":[221985],"lausa":[222046],"laupi":[275283]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fon"]={"fonasri":[58922],"fondimala":[101841,1683],"fondi":[103928,7781],"fonasbori":[118775],"fongagali":[127138],"fonijon":[302693],"fon":[339355,33,69286,75369],"foni":[344953,61,51,98799,43327],"fonoti":[350329],"fonita":[360940,57,13],"fonditulonesa":[434530],"fonobitur":[435034]};

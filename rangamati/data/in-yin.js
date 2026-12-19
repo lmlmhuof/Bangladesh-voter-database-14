@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yin"]={"yingma":[92843],"yingna":[178244],"yingmra":[179945],"yinung":[180512],"yinu":[189380,199433],"yinusing":[196133,180022,434,1143,89,635,3269,567],"yinangsing":[198351],"yinumng":[374035,1195,2499],"yingasing":[374269],"yingnusing":[374906],"yingying":[377344],"ying":[377436,10819],"yinupru":[379864],"yin":[483134]};

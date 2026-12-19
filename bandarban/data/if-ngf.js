@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngf"]={"ngfi":[66380],"ngfosu":[245064],"ngfong":[252609],"ngfo":[257756]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:psa"]={"psaya":[90380,399105]};

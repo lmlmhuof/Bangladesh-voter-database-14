@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:her"]={"hero":[5421],"herote":[6239,89585,12881],"heruoya":[9592],"heromun":[23656],"heru":[48203],"heriya":[71810,32],"heruja":[102139],"her":[133477,24670,95728,8890],"herina":[148188,858,24],"heritam":[156948],"heri":[229053]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leg"]={"lega":[141583],"leg":[201211]};

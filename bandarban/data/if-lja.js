@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lja"]={"ljanglot":[1344],"ljang":[6347,186492,82,85,61476],"ljangpung":[8223,338,524],"ljangring":[8315],"ljalng":[95315],"ljak":[157146],"ljangthui":[193022],"ljangkljang":[193102],"ljala":[224687],"ljangpa":[277055,12,10,121,9,39,64,27],"lja":[277200]};

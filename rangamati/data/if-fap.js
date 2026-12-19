@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fap"]={"fapru":[213077,16,56,31,2012,48,338,5,3,3737]};

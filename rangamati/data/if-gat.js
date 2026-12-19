@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gat"]={"gatali":[26327],"gatoyali":[26374,934],"gatidhon":[58678],"gat":[70389,7,110,191628,206972],"gathar":[71893],"gatja":[120792,100734,46],"gatng":[139027],"gatok":[262754,24],"gato":[354828,52,19],"gatoya":[461962]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gro"]={"groy":[13408,10799],"gromasing":[18499],"grojeng":[44073],"gronoti":[128787,47,130623,47,257,21723],"groti":[140653,140329,7691,545],"grora":[222243,185,15,27],"grolasing":[250697],"gronoy":[266930],"grono":[266942],"grohonuti":[280739],"gropru":[284064]};

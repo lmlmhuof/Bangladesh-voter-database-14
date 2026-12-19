@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dub"]={"dubasi":[7313,636,121,12,118499],"duberub":[17645],"dubijor":[246815],"dubijoy":[246841],"duberang":[271223,2,75,152,1887,14700],"duborang":[275504],"duberam":[287882]};

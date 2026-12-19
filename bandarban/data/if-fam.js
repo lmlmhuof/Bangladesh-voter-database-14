@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fam"]={"famng":[224059,159]};

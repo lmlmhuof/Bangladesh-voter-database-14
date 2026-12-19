@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:slu"]={"slung":[220746,345]};

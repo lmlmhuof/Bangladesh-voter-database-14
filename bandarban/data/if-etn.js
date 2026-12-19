@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:etn"]={"etng":[269581]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stp"]={"stpru":[128004,2,2]};

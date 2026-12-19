@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opr"]={"opru":[25263,7260,167842,27252],"oprusi":[41941],"oprokose":[233462],"oprubase":[233526]};

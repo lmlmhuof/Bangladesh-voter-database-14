@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uat"]={"uathoya":[1026,97187,25730,92,35598,14571,300,48079,54,168],"uathoyau":[251918]};

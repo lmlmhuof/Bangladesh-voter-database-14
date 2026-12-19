@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spu"]={"sputika":[399757,13523]};

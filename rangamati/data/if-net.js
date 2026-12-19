@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:net"]={"netri":[13149,8,20,2,17,3686,11403,194908,133038,72356,30270,1709,27,15991,15114],"netrisur":[15810,12511],"nethoya":[180021,44],"netrikumar":[197263],"netridbip":[229868,2,255],"netrisen":[428584],"netribindu":[479840]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uib"]={"uibot":[192984],"uibjola":[203127,4]};

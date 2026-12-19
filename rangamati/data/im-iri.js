@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iri"]={"irirukuya":[36469],"irikokuya":[36504],"iriye":[119788],"iri":[133286,252342,223,32703,118,16213],"iribani":[338542],"iriya":[344069,2],"iriputi":[387336,375],"iripoti":[388286]};

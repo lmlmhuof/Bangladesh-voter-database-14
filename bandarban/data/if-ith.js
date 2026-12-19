@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ith"]={"ithoya":[5266,90767,46365],"ithang":[193048],"ithoyar":[256257,309,11090],"ithor":[256434],"ithoyarodir":[256569,143],"ithoyabil":[258111],"ithoyarobil":[258137]};

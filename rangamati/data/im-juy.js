@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:juy"]={"juyonti":[31770],"juyeli":[67156,194000,29866],"juyani":[128120],"juyari":[139718],"juyanokim":[142019],"juya":[172398],"juyara":[252895],"juyona":[276765],"juyeda":[307305],"juyalini":[345289],"juyalota":[361282,42],"juyoti":[379951],"juyng":[418057],"juyel":[418521,23],"juyen":[418964],"juyang":[419682],"juyom":[454383]};

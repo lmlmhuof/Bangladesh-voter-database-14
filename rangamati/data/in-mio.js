@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mio"]={"mioya":[190122,184782],"mioyasing":[193471,1258,26196,34250,1459,116891,1397,275,60],"miong":[198250,36758,144465],"mioyang":[198363],"mioyangsing":[198506,175833],"miomasirng":[202070],"mioyongsa":[376404]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hau"]={"haukup":[16769],"hausng":[21254],"hau":[44920,222250,18002],"haunin":[267204],"hausana":[268054]};

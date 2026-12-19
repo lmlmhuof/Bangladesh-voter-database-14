@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uim"]={"uimerasing":[1304],"uimngsing":[34069],"uimala":[63976],"uimarma":[123109],"uimasa":[202019],"uimasing":[202684]};

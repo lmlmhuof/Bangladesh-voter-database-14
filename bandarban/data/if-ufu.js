@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufu"]={"ufusing":[5985,4000,152570],"ufumng":[29531,235],"ufunu":[279956]};

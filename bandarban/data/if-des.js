@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:des"]={"desoja":[13377],"des":[24287,116333,148737],"desopriy":[24841,20],"desha":[29578],"desoya":[29619],"desoha":[128822,27,79,534,94,96097,21155,41291,1142],"desoyang":[128938],"desomoni":[140635,8],"deser":[157244],"desaha":[225186],"desosondr":[258406],"desuban":[287841],"desoyan":[287872],"desona":[288033],"desuyan":[288096]};

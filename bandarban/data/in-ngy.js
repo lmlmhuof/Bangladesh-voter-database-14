@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngy"]={"ngyo":[277112],"ngyang":[280790,6730],"ngyam":[281956,3548]};

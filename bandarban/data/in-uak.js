@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uak"]={"uaking":[127961,55186,24007,13821,1112],"uaki":[131336,43267]};

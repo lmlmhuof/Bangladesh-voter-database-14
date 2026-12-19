@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fad"]={"fadungma":[224594],"faduma":[224603],"faderung":[274902]};

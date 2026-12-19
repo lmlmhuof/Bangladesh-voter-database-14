@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jsi"]={"jsing":[12340,220,31,70]};

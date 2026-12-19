@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ogn"]={"ogni":[20317,40806,88,97,230,26488,6,76,78176,4],"ogniproba":[60957],"ognimala":[88051,78239],"ognu":[98877],"ognati":[125227],"ognesori":[472542]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:itn"]={"itngti":[132860]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yis"]={"yising":[135477,240103,2518,2777,250],"yisingmng":[196684,177850],"yisingu":[196695],"yisuising":[253851],"yisingnu":[371379,5059,672,1132,1795],"yisapru":[374545,2424,5237],"yisanu":[375548,2430],"yisingpru":[376937],"yisau":[377051,89,226],"yisasing":[379933]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okj"]={"okjasing":[189656],"okjoja":[215383],"okj":[234924,108959,26242],"okjosa":[343956,22598]};

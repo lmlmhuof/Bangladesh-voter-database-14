@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dio"]={"diolota":[33495],"dioyaba":[216696,38352],"dioyema":[219885],"diola":[223471],"diolila":[358869],"dio":[484512]};

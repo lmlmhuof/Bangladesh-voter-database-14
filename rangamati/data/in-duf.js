@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:duf"]={"dufuroti":[41750],"dufaong":[252792]};

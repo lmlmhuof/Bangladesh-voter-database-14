@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fen"]={"fenoleng":[6696],"fenju":[77958],"fenotui":[247773,16051],"fening":[249499]};

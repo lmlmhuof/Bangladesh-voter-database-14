@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mai"]={"maingyi":[53461],"mai":[92396]};

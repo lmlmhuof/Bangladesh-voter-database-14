@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eun"]={"eungso":[257657],"eungoyang":[258984],"eungpa":[268256,4],"eungbi":[268261],"euna":[269113,32]};

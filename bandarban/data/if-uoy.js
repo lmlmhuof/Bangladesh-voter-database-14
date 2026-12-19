@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uoy"]={"uoyetui":[9559,37],"uoyejo":[42529],"uoyamng":[96037,33748,76831],"uoyangthoya":[279616]};

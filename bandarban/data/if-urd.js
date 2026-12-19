@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urd"]={"urdin":[234501,79,17]};

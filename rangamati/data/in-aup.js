@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aup"]={"aupru":[193165,26159,9586,336]};

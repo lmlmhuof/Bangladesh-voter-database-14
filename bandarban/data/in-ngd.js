@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngd"]={"ngdi":[7042,2749,100158,83000,54469],"ngdita":[24861]};

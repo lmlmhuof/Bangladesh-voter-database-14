@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:noh"]={"nohora":[6128],"nohorangi":[6165],"nohng":[19268,21],"nohangmapru":[21061,8],"nohangma":[21067],"nohangmrasing":[21170],"noha":[121785],"nohur":[153146],"nohngrang":[242237],"nohangusang":[242920],"nohangmosing":[243308],"nohisang":[277568]};

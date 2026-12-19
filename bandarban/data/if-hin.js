@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hin"]={"hinendr":[12185,44360],"hingnup":[44022],"hinont":[52178],"hingliyana":[79120],"hingul":[143008],"hing":[149221,133791],"hinduha":[226505,35,9516,565],"hin":[277725,7230],"hingbi":[287364]};

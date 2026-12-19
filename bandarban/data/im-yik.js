@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yik"]={"yikrangno":[17069],"yikrathui":[26606],"yikjosing":[132701,123043,49],"yikjonu":[145645],"yikj":[226108,100,54],"yikuyapru":[230774,27],"yikeising":[238066,120]};

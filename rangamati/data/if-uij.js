@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uij"]={"uijara":[149638,846,37,53,781]};

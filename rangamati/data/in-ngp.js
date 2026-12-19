@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngp"]={"ngpi":[125688],"ngpru":[207481],"ngpruma":[217782,1924,91,33475],"ngpudi":[402227]};

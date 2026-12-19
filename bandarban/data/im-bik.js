@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bik"]={"biksuni":[14564],"bike":[21019,4378],"bikonoti":[127170],"bik":[133741],"bikomoti":[140064],"bikarunesa":[214563],"bikul":[221580],"bikingpuri":[225153],"biksng":[230506],"biksu":[254152],"bikngti":[274583],"biking":[286761]};

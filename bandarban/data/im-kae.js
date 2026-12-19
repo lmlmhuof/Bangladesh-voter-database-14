@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kae"]={"kaeime":[19116],"kae":[134618,15188,118467],"kaeung":[257679,10596,6,595],"kaeng":[268948],"kaeo":[285202,46]};

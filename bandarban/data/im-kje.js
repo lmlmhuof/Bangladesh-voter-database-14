@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kje"]={"kjeyang":[19308],"kjeing":[19317,45,21,11,2,26,223775],"kjei":[19356],"kjeyamrasing":[21134],"kjeng":[24103],"kjesang":[24422],"kjesangpru":[29085],"kjeithui":[29325],"kjesing":[124193],"kjeoyasing":[233889],"kjeyama":[243181],"kjeima":[243233],"kjeya":[264527],"kjeyau":[266505],"kjeisingpru":[274366]};

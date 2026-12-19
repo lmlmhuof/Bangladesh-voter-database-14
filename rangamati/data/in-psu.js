@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:psu"]={"psuima":[193872,798],"psuki":[290125],"psur":[331780]};

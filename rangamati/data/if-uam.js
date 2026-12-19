@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uam"]={"uamng":[193652,7,23,14771,164598,357,415,457,35,251],"uamarma":[382208]};

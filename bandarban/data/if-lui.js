@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lui"]={"luidi":[5327,1609],"luing":[8534,211,100,14],"luin":[9454],"lui":[25028,5374,103007,139493],"luiteng":[50110],"luiyng":[94927],"luingsa":[130709],"luisa":[144606,81682,38],"luiba":[157795],"luiksay":[176305],"luisau":[288516]};

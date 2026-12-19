@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apl"]={"aplusing":[113182],"aplob":[117060],"aplatun":[243411]};

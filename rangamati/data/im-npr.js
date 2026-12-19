@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:npr"]={"npruma":[249365,28]};

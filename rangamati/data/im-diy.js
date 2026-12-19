@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:diy"]={"diye":[56909],"diyanoti":[85416,1,2],"diy":[132144,3882,226099],"diyanjabi":[146752],"diyomuki":[240840],"diyok":[245391],"diyaron":[326788],"diyol":[339365],"diyangpoti":[418037]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kiu"]={"kiu":[67715,22342,189,43557,6851,45002,3022,12936,6012],"kiusing":[85431,170129],"kiuje":[95626],"kiusamng":[255612],"kiumng":[255636],"kiumngsing":[255640],"kiunusing":[255658],"kiusinuh":[255660],"kiusasing":[255903],"kiumngu":[265288],"kiusingmng":[265684]};

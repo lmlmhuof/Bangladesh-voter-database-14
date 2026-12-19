@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uam"]={"uama":[193797,60700,117409,891,1904]};

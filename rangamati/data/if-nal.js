@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nal"]={"nal":[19069,253444,76466,8378],"naloti":[31952],"nalok":[39561],"nalja":[39646,7417],"nalon":[45466],"nalini":[61810],"nali":[133710],"naloni":[244363],"nala":[244921],"nalambor":[456945]};

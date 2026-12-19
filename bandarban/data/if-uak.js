@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uak"]={"uakoy":[17443,211188],"uaki":[33146,99255,111588],"uakosu":[123188],"uak":[268882],"uakong":[276539]};

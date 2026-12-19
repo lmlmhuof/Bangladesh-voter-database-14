@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fol"]={"fola":[212,249142,37280],"folngpru":[5776],"folindr":[15872],"folimiya":[29638],"folendr":[35623,288,16857],"folung":[184284],"folau":[224262],"folamng":[225234],"folek":[240482],"folng":[250875,17442,6,16,2],"folim":[259341],"foljang":[276642],"folei":[277747],"folnga":[278623],"folirang":[289281]};

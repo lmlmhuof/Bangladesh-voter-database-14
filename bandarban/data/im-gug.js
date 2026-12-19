@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gug"]={"gugati":[126696,133294,19452]};

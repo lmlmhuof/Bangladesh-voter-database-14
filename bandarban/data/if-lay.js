@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lay"]={"lay":[7724],"laya":[7833],"layop":[8355,258676,8],"layoli":[9843],"layab":[70504],"layodung":[140112],"layek":[147854],"layen":[202690,74428],"layo":[244595,18,6],"layu":[244816],"layona":[281121],"layang":[284131]};

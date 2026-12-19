@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ney"]={"ney":[9143],"neyama":[9262],"neyar":[67608],"neyangpuri":[134893],"neyad":[134990],"neye":[152687],"neya":[165692,228],"neyonotori":[174130,25520],"neyobi":[197838],"neyon":[199538],"neyotri":[242123],"neyabi":[243178],"neyot":[317448],"neyt":[325166],"neyebi":[405551],"neyjebi":[413482]};

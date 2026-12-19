@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imn"]={"imngting":[178447],"imng":[181459,26931,260,46040,22,78184,136,55239,65394],"imngsing":[254897]};

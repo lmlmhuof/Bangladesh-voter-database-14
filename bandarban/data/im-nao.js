@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nao"]={"naoyang":[5413,27847,192474,18755,6041,13558],"naoyei":[5680],"naomin":[6948,2671,140520,2,4],"naongbi":[14309,34513],"naoyng":[14335,69256],"naoya":[25702,204624,40026],"naorung":[47142],"naoro":[48813],"naoyabi":[52242,2,48,2],"naoyari":[52340],"naobang":[200806],"naokoklem":[276703],"naosng":[287395]};

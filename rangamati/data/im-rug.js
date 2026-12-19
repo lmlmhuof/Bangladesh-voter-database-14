@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rug"]={"rugobanu":[45457],"ruguni":[54993,338516],"rugn":[92337],"rugi":[132745],"rug":[135437],"rugoni":[139863,22178,204138,23880],"rugopori":[140541],"rugabi":[181647],"rugoban":[184641],"rugoj":[305456],"rugani":[383323],"rugo":[392834],"rugonilota":[393565],"rugini":[400898],"rugnomala":[413948]};

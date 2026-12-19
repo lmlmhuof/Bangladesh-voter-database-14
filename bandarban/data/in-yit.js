@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yit"]={"yithuising":[17242,114385,110324,31317],"yitui":[138452],"yithui":[143799,80305,52861],"yithoya":[145633,32705,42853],"yithoyasing":[169955],"yithuimng":[232836],"yithoyamng":[234533],"yithuing":[248388],"yithuipru":[278298]};

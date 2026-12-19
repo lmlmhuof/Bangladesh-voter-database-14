@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yar"]={"yar":[45589,200427],"yaromen":[47365],"yaring":[126393],"yaroklang":[245997,68],"yarotui":[250456,2,30305]};

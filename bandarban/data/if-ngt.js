@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngt"]={"ngthng":[257072],"ngtng":[283079,38,2062],"ngtui":[285178],"ngthom":[287544],"ngtom":[287554]};

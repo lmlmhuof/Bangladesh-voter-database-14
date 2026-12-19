@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isn"]={"isngti":[226461]};

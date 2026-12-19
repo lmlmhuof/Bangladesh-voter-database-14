@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fng"]={"fngta":[51074,211893,21833,94,38],"fngname":[158276],"fngse":[226784],"fngprem":[247610],"fngsang":[252252,5,89]};

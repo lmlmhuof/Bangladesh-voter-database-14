@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lie"]={"lie":[244065],"lieng":[274460]};

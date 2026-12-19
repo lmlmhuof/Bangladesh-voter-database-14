@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:loy"]={"loya":[17594,13808,43,15439,2190,1378,130455,45929,17489],"loyel":[44635],"loyomngsing":[189169],"loyangsa":[220871],"loyanu":[226023,788],"loyasingmng":[226851],"loyasasing":[226925],"loyasamng":[232046],"loyasingpru":[232738],"loyosi":[255100],"loyokim":[256654],"loying":[269171],"loyasing":[271080]};

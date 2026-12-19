@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teu"]={"teuri":[6688],"teu":[253150]};

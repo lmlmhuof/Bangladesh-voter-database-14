@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:duk"]={"dukoka":[6472,186578],"duka":[7630,127037,58600],"duk":[8283,21650,171866],"duki":[84979,156485,27347],"dukrasing":[116157],"dukiniya":[126215],"duking":[159948],"duksa":[188928,571,3393],"duku":[205554],"dukirung":[263389,12312],"dukerung":[274711]};

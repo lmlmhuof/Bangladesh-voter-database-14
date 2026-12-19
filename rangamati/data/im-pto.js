@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pto"]={"ptola":[99053,763]};

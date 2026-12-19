@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nua"]={"nuasing":[124387,68001],"nuau":[178423],"nua":[179339,40512],"nuamng":[387253]};

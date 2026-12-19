@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lig"]={"ligura":[263475],"ligokja":[311304,1,2,2,350],"liga":[356706]};

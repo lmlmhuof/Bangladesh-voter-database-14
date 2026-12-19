@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"dat":[132270,3432],"datotu":[133657],"datja":[226693],"dathasara":[374221],"datakorn":[384013]};

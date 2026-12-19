@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dhn"]={"dhnglo":[8053],"dhngbi":[13098],"dhngmala":[82245],"dhngmjau":[127488],"dhngthui":[142548],"dhngsime":[148635],"dhngsiha":[226532]};

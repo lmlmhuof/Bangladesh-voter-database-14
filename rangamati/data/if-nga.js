@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nga"]={"ngame":[124891],"ngameri":[192205,51],"ngan":[261528,3773,123980],"nganak":[382394],"ngapung":[454023]};

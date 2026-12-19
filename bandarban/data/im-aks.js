@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aks"]={"aksjama":[32691,388,126],"aksor":[48066]};

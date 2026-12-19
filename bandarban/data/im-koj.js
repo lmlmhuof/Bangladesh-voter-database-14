@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:koj"]={"kojobi":[1319],"kojerung":[8296],"kojising":[17319],"kojoy":[35646],"kojona":[81689,47878,210,13],"kojoni":[116345,36340,94263,12616,29430],"kojan":[259248],"koju":[268246,2,2,676,263,29],"kojoniyari":[273341],"kojoru":[280371]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lig"]={"ligjal":[20786,11532,303628],"ligokng":[136973],"ligjan":[399218]};

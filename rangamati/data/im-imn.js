@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imn"]={"imngbari":[221254]};

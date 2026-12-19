@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gau"]={"gauya":[167963],"gaurau":[181332],"gaus":[181668,21]};

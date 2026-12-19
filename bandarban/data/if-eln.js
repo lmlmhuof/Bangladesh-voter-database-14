@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eln"]={"elngngja":[234992],"elng":[255091,3636,67,15626]};

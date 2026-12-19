@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tlo"]={"tlon":[48562],"tloyng":[254919],"tlom":[255377,1041],"tloyang":[257965],"tloyangkimothang":[258057]};

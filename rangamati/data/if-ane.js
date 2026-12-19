@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ane"]={"anekja":[48528],"anes":[82119,59110,177983],"anemng":[92824],"ane":[123577,79425],"anek":[129946,5172,110,5534],"anesur":[430345]};

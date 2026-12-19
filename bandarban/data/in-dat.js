@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"dat":[44057,72685],"dathang":[287616]};

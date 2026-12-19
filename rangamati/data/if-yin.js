@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yin"]={"ying":[369578],"yingjuong":[374035]};

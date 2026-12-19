@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agi"]={"agiya":[255724,37,114],"aging":[277620]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apn"]={"apngma":[65477],"apngpru":[136339],"apng":[249710,52]};

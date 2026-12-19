@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rio"]={"riong":[6507,2175,33296,98242,53055],"rioha":[140615],"rioyang":[177654],"riongpru":[228815],"rionang":[244616,5,176,56,13818],"riothng":[244841,74,436]};

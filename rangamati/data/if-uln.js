@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uln"]={"ulng":[128400,105806]};

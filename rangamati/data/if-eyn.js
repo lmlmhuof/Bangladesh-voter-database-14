@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eyn"]={"eyngsapru":[215537],"eyngkiong":[217902],"eyngthoyau":[220157],"eyngsi":[220319],"eyng":[220372,335,280,17,23,2,664],"eyngpru":[220708],"eyngjapru":[221096],"eyngthuiong":[221097]};

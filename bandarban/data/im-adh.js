@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:adh"]={"adhumaso":[32801],"adhung":[115960,95243,505,56,55040],"adhungme":[126491,12466,53,508],"adhungma":[144041,94,63275,36768],"adhungse":[207815],"adhng":[223036]};

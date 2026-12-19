@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agr"]={"agra":[42086,210797,26403,19],"agrjapru":[201756],"agrang":[237221],"agrangse":[242664,33405,290],"agrose":[242738,35935],"agro":[243122],"agromng":[279269,12],"agramng":[279374]};

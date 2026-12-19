@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:itg"]={"itgi":[56710,273850,32866,10,2]};

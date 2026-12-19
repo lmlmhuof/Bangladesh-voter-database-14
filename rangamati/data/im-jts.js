@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jts"]={"jtsuli":[60012],"jtsona":[64661,723]};

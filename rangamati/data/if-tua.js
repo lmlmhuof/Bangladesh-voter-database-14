@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tua"]={"tuagja":[139424],"tuapru":[246368],"tuaong":[248730]};

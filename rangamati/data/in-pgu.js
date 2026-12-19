@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pgu"]={"pgula":[359002]};

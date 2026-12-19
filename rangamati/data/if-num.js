@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numjan":[13423],"numja":[14478],"numem":[16892],"numan":[35310,50,6],"numos":[141386],"numng":[249363],"numa":[256865]};

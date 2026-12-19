@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yay"]={"yayng":[49142,39]};

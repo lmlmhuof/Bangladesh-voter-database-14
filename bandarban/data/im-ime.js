@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ime"]={"imesing":[95923,153718],"ime":[142215,48747],"imeyasing":[222026]};

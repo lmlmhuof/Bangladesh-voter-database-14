@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tig"]={"tigini":[15697,10678,62886,411,10,250,11778,939,302794],"tigulo":[67330],"tigoni":[88091],"tigirikja":[259751,858],"tigiriksja":[259761],"tigi":[259769],"tigendr":[340434,126181],"tigja":[370521],"tigroha":[383124],"tigidi":[440893]};

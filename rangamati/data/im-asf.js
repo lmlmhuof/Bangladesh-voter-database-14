@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asf"]={"asful":[122718,682]};

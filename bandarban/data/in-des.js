@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:des"]={"des":[24322],"desing":[36468,38482,173284],"desopoti":[113758],"desoti":[114693,12353,109036,5445,38899,8856,42],"desoha":[128818,96253],"deserung":[140633],"desomoni":[140860],"destomanik":[157260],"desorun":[226673],"desora":[226763],"desang":[227025],"desa":[234631],"desboti":[287866],"desuyan":[287873]};

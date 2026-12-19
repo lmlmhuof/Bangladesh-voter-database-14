@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eut"]={"euthang":[266940,1348]};

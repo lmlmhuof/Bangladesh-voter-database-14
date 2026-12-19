@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:doa"]={"doapru":[26218],"doalng":[44109],"doaong":[144665],"doasing":[237497]};

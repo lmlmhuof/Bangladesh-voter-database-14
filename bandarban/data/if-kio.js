@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kio"]={"kiongri":[36737,49],"kiong":[37156,35829,111755,35281,16376,30549,4,5,1146],"kiongpru":[37160],"kioya":[255912]};

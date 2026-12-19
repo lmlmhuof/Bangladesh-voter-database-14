@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:otj"]={"otj":[117409,10760,2908,4344,19,21,158,940,27894],"otjal":[130532],"otjomon":[135632],"otjeya":[159124],"otjasing":[385560]};

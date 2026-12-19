@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poa"]={"poama":[196461,35],"poapru":[196490],"poasing":[196511],"poarui":[248856],"poa":[380887]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pes"]={"pesati":[40245],"pesuma":[41237],"pesan":[55913],"pesora":[56268],"pesa":[56586,1820,79421,3387,20245,296615],"pesagi":[123893],"pesingma":[228808],"pesabi":[234473],"pes":[236417,23368],"pesu":[345247],"pesuni":[440034],"pesjali":[460940],"pesol":[473490]};

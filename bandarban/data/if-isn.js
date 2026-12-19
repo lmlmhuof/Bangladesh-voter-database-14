@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isn"]={"isng":[126396,4,56,1,119952,91,2466],"isnga":[263251]};

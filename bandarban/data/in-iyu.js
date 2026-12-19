@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iyu"]={"iyungpuri":[12216],"iyungs":[50642,209044],"iyungnom":[109965],"iyung":[132975,731,31,23555,119584,5689],"iyungsa":[150288],"iyungsng":[158621]};

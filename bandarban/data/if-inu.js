@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inu"]={"inus":[30024,24878,122129],"inu":[86178,88712]};

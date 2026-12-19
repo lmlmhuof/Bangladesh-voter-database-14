@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jig"]={"jigilikja":[356190,30,63934,38,47,19],"jigoha":[383092,26],"jigr":[383321,27,572,4,7,398],"jiga":[401931]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eng"]={"engela":[123444,38,169,9690,2,1262,39,1018],"engliyana":[131786,1],"engula":[140071],"engmoy":[142334,5],"engku":[157072],"engu":[395663,175,30]};

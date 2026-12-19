@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yuk"]={"yukolok":[246356],"yuka":[248983,4,77,167],"yukoyang":[250867],"yuk":[282715,2883,2,40],"yukosoha":[285713,19,2]};

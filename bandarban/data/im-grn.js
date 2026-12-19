@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:grn"]={"grngti":[126967,1809,148265,32,64,1535],"grngma":[222967]};

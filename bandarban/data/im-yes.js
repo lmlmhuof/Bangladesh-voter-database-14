@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yes"]={"yesoy":[6312],"yeso":[28106],"yesangnu":[68214],"yesing":[95734,81477],"yesang":[244986]};

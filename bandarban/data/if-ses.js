@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ses"]={"sesoring":[8625],"sesing":[20878,223074],"sesondr":[22037],"sesond":[22079],"sesim":[25406],"sesau":[64052],"sesaong":[66357,64929],"sese":[109980,179274],"sesingong":[112915],"sesom":[188977,16],"sesot":[189371],"sesob":[227301],"sesapru":[231102],"seson":[231506],"sesamng":[268394],"seseha":[289419]};

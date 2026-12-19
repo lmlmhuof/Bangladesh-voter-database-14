@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"graful":[15786],"gra":[17721,221566,31783,13462],"graha":[95613],"gramon":[128813,759,98,31,16,22,74],"grang":[243186],"grabriyel":[260055],"grangsng":[273416],"grangsa":[276968],"grangsaong":[277236],"grangsang":[277540],"grauha":[278970,149],"grapruha":[279031,124],"grafuha":[279088]};

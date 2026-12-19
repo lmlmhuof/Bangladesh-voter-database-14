@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fut"]={"futja":[121098,281727],"futon":[126337],"futhoyasing":[373372,93331],"futhoyau":[374333,379,6824],"futhoya":[381600],"futikja":[395585,17,15,49,22,102]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mio"]={"mioyang":[658],"mioya":[15482],"miorika":[75084],"miong":[228658]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oth"]={"otherung":[6734,218242],"othay":[7012],"otho":[62352,9032,78842],"othuya":[133031],"othoyau":[162828],"othamng":[223667],"othopu":[225143],"othoy":[237207],"otharung":[245155]};

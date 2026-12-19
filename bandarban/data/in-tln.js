@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tln"]={"tlng":[224941,30171,8128,200],"tlngngur":[225275],"tlngpao":[258373]};

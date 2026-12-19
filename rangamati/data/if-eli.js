@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eli"]={"elin":[32695,7,12126,391,154536,43236],"elimng":[192431]};

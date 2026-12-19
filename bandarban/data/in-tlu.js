@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tlu"]={"tluyang":[44331,222,209276,406,59],"tlung":[67237,49,1202,195058],"tluyangkil":[255029]};

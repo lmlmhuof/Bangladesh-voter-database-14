@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atu"]={"atung":[15657],"atum":[48953,91522,48810,59781,37228],"atu":[96640],"atuda":[121896],"atun":[133510],"atume":[146125],"atumng":[255576]};

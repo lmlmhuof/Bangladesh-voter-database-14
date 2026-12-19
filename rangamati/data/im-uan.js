@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uan"]={"uangi":[129101,13,179,869],"uano":[189416],"uangsing":[190432,184512,6]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lim"]={"limotui":[9672],"lim":[44901,88676,34,922,22275,31953,49804,1145,6178,18211,8825],"limese":[162670],"limopor":[188732,4118,130],"limuya":[188748],"limoklang":[189372],"limopoy":[189407],"limotay":[189577],"limopar":[192914],"limosang":[263799]};

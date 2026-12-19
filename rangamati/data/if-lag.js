@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lag"]={"lagu":[44202,86432,6194,341,1113],"laga":[46745,111,351997],"lagasul":[46940],"lagasula":[49447,246],"lagara":[88918],"lagau":[93138],"lageha":[125038,211,19,23],"lagj":[135985,316263],"lagopu":[136865],"lagomuni":[138265],"lag":[138872],"lagumuni":[141548],"lagudum":[405090,2056],"lagudhum":[406944,16]};

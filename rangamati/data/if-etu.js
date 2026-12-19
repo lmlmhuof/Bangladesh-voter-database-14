@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:etu"]={"etutuk":[134682],"etuk":[141826],"etu":[434959]};

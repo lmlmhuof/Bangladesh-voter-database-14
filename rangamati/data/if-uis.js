@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uis"]={"uisamng":[256497,175],"uisoli":[455301,2,222]};

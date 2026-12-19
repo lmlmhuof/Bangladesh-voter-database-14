@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ogr"]={"ogroja":[18004],"ogrodhon":[35745],"ogrojoy":[170867],"ogrojoti":[200732,289881],"ogrosri":[208648],"ogrosbor":[338778],"ogroh":[344315],"ogr":[422423]};

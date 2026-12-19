@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tla"]={"tlan":[40194],"tlangming":[40202],"tlangjoyam":[131911],"tlamoyan":[141813]};

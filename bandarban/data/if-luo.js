@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:luo"]={"luoya":[283216,14,78]};

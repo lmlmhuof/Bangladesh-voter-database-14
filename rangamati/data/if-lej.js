@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lej"]={"lej":[11990,118524,35140,5,17],"lejopora":[165770]};

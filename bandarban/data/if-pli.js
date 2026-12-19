@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pli"]={"plinodon":[168,46],"pliyar":[253294],"plik":[283371]};

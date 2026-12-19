@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dim"]={"dime":[48666],"dimiliksa":[112101,285339],"dimilikja":[113547,1209],"dimandr":[125605],"dimopuri":[132486],"dimilimo":[148567],"dimokje":[156727],"dimant":[159583,159],"dimayu":[305759],"dimja":[359683]};

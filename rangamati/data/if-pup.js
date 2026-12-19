@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pup"]={"pupu":[13859,1065,123],"pupolja":[224119],"pupukui":[244140],"puporaj":[287982],"pup":[288079,224],"pupodon":[340462],"pupon":[428481,146]};

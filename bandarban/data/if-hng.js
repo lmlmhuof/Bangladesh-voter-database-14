@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hng"]={"hngs":[1400,48636,204,3,36,33,9],"hngla":[6877,271057],"hnga":[7051,237443],"hngpng":[46844],"hngbaong":[251502],"hngking":[268282],"hngosa":[275257],"hngle":[277283],"hngoya":[282229],"hng":[287093]};

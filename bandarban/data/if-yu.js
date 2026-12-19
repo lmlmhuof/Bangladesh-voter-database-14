@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yu"]={"yu":[44502,101388,42849,94395]};

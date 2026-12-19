@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kre"]={"kreiu":[123907,255962],"kreingong":[145036],"kreingsngma":[145207],"kreing":[145808],"krei":[145814],"kreisein":[145816],"kreyng":[181359],"krema":[193907,8220],"kredama":[218870],"kred":[238015],"kredema":[245909],"kretama":[249336,38],"krepa":[398400],"krengiyuri":[452413]};

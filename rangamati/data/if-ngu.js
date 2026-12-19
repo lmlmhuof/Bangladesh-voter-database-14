@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngu"]={"ngurothanokima":[40227],"ngur":[40853,91151,57,10023,122],"ngurothan":[40904,36],"nguroloma":[132145,64],"ngunosim":[142091],"nguromoni":[199667],"ngu":[222953],"ngulal":[246621,63,53]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tue"]={"tuesing":[48900],"tue":[52668]};

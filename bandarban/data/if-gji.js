@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gji"]={"gji":[27884,33,2,38,8,9,209998,4403,1794],"gjingsing":[237157,144],"gjikemng":[237595,285],"gjikimng":[238068]};

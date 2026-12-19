@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kid"]={"kidng":[58554],"kidiong":[207458],"kidok":[369832],"kidhang":[382355],"kiduha":[383010,1101],"kidung":[383309]};

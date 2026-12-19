@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yok"]={"yokoyam":[5830],"yok":[44433,96,654,202796,37520],"yokole":[133046],"yokoyen":[150339,96016,35803],"yoka":[180819]};

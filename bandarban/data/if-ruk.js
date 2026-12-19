@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruk"]={"rukun":[1956,112],"ruku":[52819,3516,54777,60496],"ruk":[134227],"ruksini":[136542,130,7119],"rukoso":[175686],"rukon":[178932]};

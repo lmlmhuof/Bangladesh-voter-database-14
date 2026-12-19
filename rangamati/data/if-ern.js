@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ern"]={"erng":[193237,13,60943],"erngkaji":[221506]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:utm"]={"utmes":[114415,37154],"utmasari":[374235]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hik"]={"hiking":[263863,3700],"hikli":[276703],"hikiya":[286893]};

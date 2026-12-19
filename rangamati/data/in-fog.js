@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fog"]={"fogun":[129431],"fogira":[457886,25222]};

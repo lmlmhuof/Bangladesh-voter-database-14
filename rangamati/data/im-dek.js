@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dek"]={"dekote":[14366,5,4,6,356,16491,85,4315,758,955,42570,16444,57205,105,140],"dekotje":[31241,2],"dekjapoti":[140433],"dekje":[154078],"dekjosida":[237672],"dekona":[358150],"dekising":[378650],"deksje":[392044],"dek":[420124]};

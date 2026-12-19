@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gip"]={"gipru":[282947]};

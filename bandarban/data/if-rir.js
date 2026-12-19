@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rir"]={"rirao":[10046,268165],"rirendr":[69184,90992]};

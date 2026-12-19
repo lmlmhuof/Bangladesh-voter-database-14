@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ril"]={"rilaong":[131246,64821],"rila":[196133]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yen"]={"yenoyi":[9081],"yenotui":[45497],"yen":[48225,198126,3152,32611,21,4206],"yeng":[59064,189818,1000],"yenopao":[249086],"yengpung":[281652,155,52]};

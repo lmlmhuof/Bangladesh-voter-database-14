@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gab"]={"gabja":[91767],"gabur":[131338],"gabusan":[131359,369],"gabenga":[132599],"gabriyel":[140614],"gabuje":[153121],"gabobenga":[161302],"gaboja":[331559],"gabusja":[331957],"gabuja":[335589],"gabrel":[382821]};

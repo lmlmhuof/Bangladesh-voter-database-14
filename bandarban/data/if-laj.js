@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:laj"]={"lajang":[7601],"lajom":[7993],"laja":[15885],"lajing":[48987],"lajin":[49102,145],"laju":[84995],"lajan":[189526],"lajomohon":[199567],"lajangpru":[201032],"lajau":[201083,1482,398,8,70,35,30],"lajangpu":[202290],"lajo":[213589],"lajamng":[222088],"lajeong":[229763]};

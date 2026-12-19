@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hip"]={"hipu":[12895,159]};

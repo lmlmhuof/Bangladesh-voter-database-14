@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fng"]={"fngke":[6666],"fngsaoye":[70342],"fngsa":[72916,102117,45908,154],"fngsari":[98255,79091,392,66,42069,836,133,1368],"fngkjari":[110232],"fngoye":[125832],"fngong":[138700],"fngkri":[177712],"fngkiya":[250452],"fng":[283874],"fngoy":[287223]};

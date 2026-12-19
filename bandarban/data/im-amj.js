@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:amj"]={"amja":[20609,78,225468,33714],"amjopru":[21694,23,244300,58,148],"amjepru":[21720],"amjang":[35265],"amjosing":[67055],"amjo":[67540],"amjanu":[221106,19,37,3,53013,3350,958],"amjoking":[222468],"amjau":[235688,77,65,8],"amjasang":[270132,953,8858],"amjapru":[273843],"amjakoy":[279963],"amjasng":[288529]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uta"]={"utasing":[33542,89501,14,71],"utamng":[89312],"utanosing":[201727]};

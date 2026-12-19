@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngn"]={"ngnang":[5963,3438,160,60,342,140127,8,143],"ngneng":[189291]};

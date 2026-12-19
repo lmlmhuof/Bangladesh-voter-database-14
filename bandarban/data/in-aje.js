@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aje"]={"ajei":[24049,215157,12624],"ajeda":[27720],"ajera":[41949,223547],"ajeke":[232921,18442,23],"ajema":[251274],"ajek":[251382,26335],"ajeipru":[279300]};

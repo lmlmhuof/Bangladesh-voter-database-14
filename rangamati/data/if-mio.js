@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mio"]={"miongu":[124751],"miopuru":[127909],"miong":[178066,19991,15,176751,7,112,1478,5623],"miongpru":[211150],"miongj":[375474,2278,125]};

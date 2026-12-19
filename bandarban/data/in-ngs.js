@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngs"]={"ngsamng":[5242,238548],"ngsim":[224996],"ngsng":[283425,699]};

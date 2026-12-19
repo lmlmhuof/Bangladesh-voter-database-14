@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ntu"]={"ntumen":[12566],"ntu":[252762]};

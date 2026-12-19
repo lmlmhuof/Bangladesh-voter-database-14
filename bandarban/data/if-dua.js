@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dua"]={"duapru":[11500,44733,9478],"duaong":[26236,104274,105757],"duau":[33907],"dua":[36311]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:duy"]={"duyar":[49737],"duyele":[89616,209785],"duyalonga":[92455],"duya":[92475,38972,63873],"duyng":[131237],"duyapu":[140855],"duyan":[330357],"duy":[330911],"duyorui":[332235],"duyal":[345955],"duyala":[384767]};

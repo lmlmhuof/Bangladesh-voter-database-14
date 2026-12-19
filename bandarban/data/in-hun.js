@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hun"]={"hun":[2398,237337,86,274,16885,635,83,604,24,9306,30],"hungpau":[7883],"hunafa":[60257],"hunofa":[128613],"hunufa":[148996],"hungiung":[193014],"hunoleng":[285401],"hung":[287690]};

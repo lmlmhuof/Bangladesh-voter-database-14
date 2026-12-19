@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okl"]={"okl":[233136,112]};

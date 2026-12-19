@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eut"]={"eutilng":[244624],"euthng":[244834,109],"euthang":[267807]};

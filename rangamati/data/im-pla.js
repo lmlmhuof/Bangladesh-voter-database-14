@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pla"]={"planit":[40907,788],"plangya":[118641],"plamrasing":[119011]};

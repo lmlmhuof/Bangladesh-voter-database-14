@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fay"]={"fayeja":[184798,58,515,235650],"fayoma":[351828,100],"fayojonesa":[420680],"fayoja":[421009,4,42],"fayema":[442569]};

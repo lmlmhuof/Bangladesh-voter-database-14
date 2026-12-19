@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tag"]={"tagolokja":[23820,6],"tagara":[26154,24646,106103,5578],"taga":[146378,94,122],"tag":[166267,169],"tagurika":[305343],"tagi":[384743],"tagulung":[423356]};

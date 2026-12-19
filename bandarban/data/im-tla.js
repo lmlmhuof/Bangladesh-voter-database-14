@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tla"]={"tlaupor":[50352],"tlang":[239885,17487,5610],"tlangsaler":[239889,8,120],"tlangpao":[250727,12453],"tlasiyam":[256389],"tla":[256723,10415,743,17977],"tlapui":[256768],"tlamoy":[258015],"tlami":[258041],"tlasangpru":[264594],"tlakim":[267139],"tlaya":[267167]};

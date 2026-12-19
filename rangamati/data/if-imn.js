@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imn"]={"imngsing":[218148]};

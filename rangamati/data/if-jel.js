@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jel"]={"jel":[119772,325414],"jelethudin":[122043],"jele":[173106],"jelokod":[272850]};

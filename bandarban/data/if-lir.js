@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lir"]={"lirar":[149048],"liro":[188990],"liri":[189266,70,3649,111],"lira":[267593,166]};

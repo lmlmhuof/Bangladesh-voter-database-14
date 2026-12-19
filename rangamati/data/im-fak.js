@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fak"]={"fakotoyi":[142280],"fakomoyi":[142326,6],"fakira":[188318],"fakera":[189908],"fakir":[255229],"fakiya":[291459],"fak":[349030,59572,9],"fakosi":[394855]};

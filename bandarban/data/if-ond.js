@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ond"]={"ondr":[1420,6765,86916,145734,38018,968],"ondobindu":[24317],"ondokar":[86215],"ondoka":[224609],"onduk":[230935],"ondula":[241590,134],"ondara":[259888,9550,2,1,498],"ondarak":[259914],"ondromoni":[273661,3643,1471,94],"ondromoti":[277113]};

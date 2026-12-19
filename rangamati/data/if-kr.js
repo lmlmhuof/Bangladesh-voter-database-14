@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kr"]={"kr":[127187,50714,54230,100777]};

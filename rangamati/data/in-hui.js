@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hui"]={"huimano":[132400]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hag"]={"hagomati":[114059,742,16,12554,8,12735,314,118093,27],"hagani":[224967],"hagjti":[237018,106,46],"hagjoti":[237036,110,4653,171],"hagasan":[259521],"hagnama":[275318],"hagidok":[280540]};

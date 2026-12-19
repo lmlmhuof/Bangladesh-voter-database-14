@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ayn"]={"ayng":[22174,117077,2572,39233,88711,5503],"ayngnu":[64322],"ayngi":[89403],"ayngsing":[121817,146607],"ayngpru":[132276],"ayngme":[221275]};

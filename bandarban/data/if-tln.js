@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tln"]={"tlngngur":[225291,2],"tlng":[255273]};

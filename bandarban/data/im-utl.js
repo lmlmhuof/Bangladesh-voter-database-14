@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utl"]={"utluma":[142444,3035,20739,1072,6386]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rif"]={"rifot":[162395,38,11795],"rifng":[222051]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:den"]={"denga":[1186,236],"denobor":[7630],"deng":[12894,308,243835,1233,27581,21],"dengkum":[44903,65,16],"dendoha":[67607],"den":[67716],"denojan":[155911],"dendr":[156637,8,132623],"dengna":[231084],"denomin":[248589,2,2],"denodr":[259014],"dengkup":[263855],"dengondr":[285923],"denosan":[289297]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nia"]={"niau":[28549,2721],"nia":[113674,119724,19207,8303,14747],"niame":[219420],"niaoyng":[241874],"niamng":[244645],"niapru":[288733]};

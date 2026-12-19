@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nio"]={"nioyaj":[77035],"nioma":[132402],"niong":[145016],"niom":[158930],"nioyaba":[224345],"nioyamng":[224759,29777,131650],"nioyasing":[249310],"nio":[301335,157000],"niomrasing":[379407],"nioyang":[386120],"nioti":[399039]};

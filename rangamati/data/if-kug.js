@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kug"]={"kugu":[32372],"kugura":[133255,2603,5219,748,10],"kugulja":[136946],"kugur":[138056],"kugusja":[140416],"kuguja":[391447,110],"kuguli":[399173]};

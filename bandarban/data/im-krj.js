@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:krj"]={"krjama":[8856],"krjasau":[33618],"krjo":[35884],"krjanusing":[66592,293],"krjojahan":[114528],"krjapru":[123080],"krjojingpru":[136295],"krja":[136476,97417],"krjosangpru":[225797],"krjangjing":[233412],"krj":[242378],"krjasangu":[263970],"krjosingu":[266000],"krjasing":[284778]};

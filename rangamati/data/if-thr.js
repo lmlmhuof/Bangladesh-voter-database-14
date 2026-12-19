@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:thr"]={"thriong":[191013]};

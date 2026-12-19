@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hom"]={"homba":[3739,94998,3776],"homu":[42602],"homaun":[106756],"homoni":[117565],"homen":[121822,48375],"homini":[125438],"homola":[144846],"homasaong":[207292],"homuimosau":[229806],"homayun":[255852],"homidur":[347619],"homoja":[355336]};

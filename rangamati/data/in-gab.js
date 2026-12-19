@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gab"]={"gabana":[20337],"gaboli":[45211],"gabriyel":[125028],"gabur":[131221],"gabu":[134728],"gabues":[157584],"gabuja":[165506],"gabrel":[383218]};

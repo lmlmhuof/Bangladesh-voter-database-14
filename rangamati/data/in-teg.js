@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:teg"]={"tegena":[19475],"tegabi":[128015],"tegomala":[131298],"tega":[131546,6735,2810],"tegon":[140856],"tegasan":[141744],"tegamoni":[384764]};

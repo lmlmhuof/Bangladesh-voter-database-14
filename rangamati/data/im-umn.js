@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:umn"]={"umngsa":[99190],"umng":[224484]};

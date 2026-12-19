@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aur"]={"auri":[102323,144273],"aurang":[180457,2],"aura":[190247,27,205],"auran":[190344,7812]};

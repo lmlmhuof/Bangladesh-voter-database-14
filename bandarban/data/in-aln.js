@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aln"]={"alng":[158696],"alnoman":[209350],"alngti":[246864,27857]};

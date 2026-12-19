@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ljn"]={"ljngimng":[187418],"ljngklang":[192855]};

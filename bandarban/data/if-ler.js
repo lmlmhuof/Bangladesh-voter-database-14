@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ler"]={"leropung":[109972],"leru":[128228,9281,14,62425,331],"leraya":[159123,42361,331,2,142,19364],"lerung":[277020]};

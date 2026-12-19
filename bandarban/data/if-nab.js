@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nab"]={"naba":[12113],"nabola":[50119,208695],"nabu":[123243,427],"naboyang":[123327],"nabi":[140123,128161],"nabira":[238483]};

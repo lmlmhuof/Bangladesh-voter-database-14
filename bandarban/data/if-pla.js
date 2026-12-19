@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pla"]={"plangnep":[48949],"planat":[95619],"plagj":[146189],"plangrao":[250227,8406],"plang":[257746,25803]};

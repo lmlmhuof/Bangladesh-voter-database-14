@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aju"]={"ajub":[34692],"ajudin":[43432],"ajufa":[109372],"ajul":[121973,147447],"aju":[136583],"ajupru":[147847],"ajumng":[371683],"ajuma":[379612,77878],"ajum":[459366]};

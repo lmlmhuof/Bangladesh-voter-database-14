@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dia"]={"dianja":[10746,129796]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tog"]={"togor":[8401,29514,16036,81416,217192,122656,5890],"togoro":[18572],"togodi":[33443],"togulukjo":[62166],"togori":[108826],"togolok":[140955],"togolo":[311161],"toguruk":[392265],"togulo":[407890],"togon":[482686]};

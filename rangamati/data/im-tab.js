@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tab"]={"tabosi":[46695],"tabi":[60622,50,318227,144,155,104442],"tabe":[64782],"tab":[130095,204],"tabobi":[139317,20,181,41,2803],"tabinda":[174024],"tabasum":[203089,94585],"tabobuya":[222156],"tabiya":[225593,3463],"tabenasa":[275733],"tabidi":[311407,39726],"tabedi":[320772],"tabiti":[321171],"tabomala":[385093],"tabun":[465801]};

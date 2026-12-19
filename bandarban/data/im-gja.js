@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gja"]={"gjarungpru":[6321,161908],"gja":[18942,8968,9051,47825,145142,17634],"gjabung":[111156,8,57461],"gjayang":[113937],"gjayangrung":[114081],"gjama":[122199,2437,14,117,4263,104724,4,1618],"gjarung":[168238],"gjalung":[173900],"gjangmasing":[201035,873,997],"gjamau":[227126],"gjangpuri":[227430],"gjangma":[229882,5512]};

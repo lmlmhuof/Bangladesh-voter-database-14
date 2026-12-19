@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uri"]={"uriloksi":[40251,47],"uri":[40296,10907,44913,52237,6313,14270,8764,143127,44696],"uriyaloksi":[58348],"uripudi":[85043],"urikana":[104647],"uring":[140996],"urikj":[157346],"urima":[177709]};

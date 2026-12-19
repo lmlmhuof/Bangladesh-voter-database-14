@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yik"]={"yikra":[26602],"yikjosing":[131361,124133],"yikjonu":[142100,2492,128839],"yikjamng":[224114],"yikj":[226106],"yikuyapru":[230166],"yikjomng":[232828],"yikeising":[237604]};

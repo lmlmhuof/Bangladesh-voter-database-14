@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eun"]={"eunah":[244577,3,2],"eungpakumi":[266949],"eung":[266952,1364],"eungbi":[268268],"eunam":[268280]};

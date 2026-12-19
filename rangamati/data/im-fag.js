@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fag"]={"fagosi":[16764],"fagi":[64668],"fagari":[82741,269759],"faguni":[116262,296395],"fagu":[139692],"fagun":[180979,6],"fagunomala":[386052],"fagabi":[395623,449]};

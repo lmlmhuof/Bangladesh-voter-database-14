@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipi"]={"ipil":[114247],"ipima":[138503],"ipika":[148662],"ipia":[155548],"ipi":[330836],"ipili":[342879],"ipina":[364321,117777]};

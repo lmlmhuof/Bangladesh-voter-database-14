@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lum"]={"lumbori":[31051],"lumobi":[123558],"lumb":[129357,6,40],"lumbolota":[129361,57],"lumbini":[130786,716,12827,21669,324364],"lumeisu":[221293],"lumesu":[247986],"luma":[389958,101102]};

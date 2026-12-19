@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tej"]={"tejendori":[112326,147,277225],"tej":[186352,123337],"tejondri":[223402,166287],"tejolubi":[243247],"tejendri":[389682,9612,65560],"tejopoti":[407688]};

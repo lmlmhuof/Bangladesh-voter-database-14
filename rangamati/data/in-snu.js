@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:snu"]={"snumng":[202077,180019]};

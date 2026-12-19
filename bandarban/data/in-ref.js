@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ref"]={"refa":[90007,71103],"refosondr":[126676],"refayet":[214820],"refayetul":[216357],"refayot":[217914]};

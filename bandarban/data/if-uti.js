@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uti"]={"utinga":[5701],"utingso":[66308,248,19317,80],"uting":[68363,87,17236],"utingmng":[68902,122],"utingnu":[85375,219]};

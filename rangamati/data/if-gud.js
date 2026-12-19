@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gud"]={"gudumoni":[7898],"gudungka":[32272],"gudu":[43963,202582,96261,141,66162],"gudomja":[54056,4035],"guder":[58601],"gudhu":[126076,326340],"gudh":[127088],"gudomr":[165638],"gudomb":[165858],"gudisen":[181145],"gudam":[234635,15],"guduk":[339442,22,26333],"gudasondr":[383607,4],"gudumb":[408571],"gudom":[490423]};

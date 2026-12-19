@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ebn"]={"ebngsing":[377175,110]};

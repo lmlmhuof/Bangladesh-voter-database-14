@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ija"]={"ijasomin":[25114,191016],"ijajul":[76108,247176,112076,37518],"ija":[199721,209977],"ijarodar":[239055],"ijaj":[486849]};

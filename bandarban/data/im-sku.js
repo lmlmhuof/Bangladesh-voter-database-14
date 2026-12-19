@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sku"]={"skulati":[274378]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pup"]={"pupusing":[20512,85,65017],"pupon":[69904],"pupao":[95036,154528],"pupasin":[201040],"pupruma":[235634]};

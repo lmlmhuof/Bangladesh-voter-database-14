@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usj"]={"usj":[28792,31132],"usjomng":[231127,10],"usjapru":[235779],"usja":[254511,10470],"usjangmng":[269783]};

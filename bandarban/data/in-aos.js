@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aos"]={"aosarul":[125975],"aosing":[176990],"aosaf":[179254]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uke"]={"ukerng":[132859],"ukeima":[145152],"ukesing":[155107,64588,34583],"ukenit":[221937],"ukeinu":[224833],"ukemng":[378347],"ukeisa":[406645],"ukeila":[418417],"ukei":[418427]};

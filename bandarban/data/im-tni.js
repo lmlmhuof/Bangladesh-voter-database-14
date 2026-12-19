@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tni"]={"tning":[29591],"tniyar":[233173]};

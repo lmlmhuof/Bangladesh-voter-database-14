@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gro"]={"grohon":[41451],"gronoti":[125015],"groma":[218818],"gromano":[218934,35,23332],"gromana":[219079],"gromaja":[243877],"gromoja":[243907],"grongsa":[243908],"grosi":[254182],"groyomra":[375373],"groyoma":[375724],"gromasing":[387158,233],"gromaung":[452667]};

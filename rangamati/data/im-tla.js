@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tla"]={"tlayangsoyng":[141757],"tlangsel":[142067,12],"tlangsir":[142165],"tlangsiri":[292425]};

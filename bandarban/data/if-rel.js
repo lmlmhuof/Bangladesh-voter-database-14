@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rel"]={"relng":[5355],"rela":[6783],"relaong":[131237,54],"relau":[180970],"relung":[269196,3723]};

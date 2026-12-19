@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kru"]={"kruksetri":[57170],"krus":[173666],"krupru":[202874],"krusaong":[204823,2556],"krung":[217773],"kru":[220643,34192],"kruholapru":[221084],"krujarui":[248467]};

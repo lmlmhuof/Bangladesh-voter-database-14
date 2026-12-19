@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:elu"]={"elum":[51681],"elu":[94386],"elung":[258350,495,10357]};

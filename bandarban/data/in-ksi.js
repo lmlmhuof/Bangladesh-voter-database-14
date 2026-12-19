@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ksi"]={"ksirod":[65351],"ksirendr":[73713],"ksingnu":[220977]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dag"]={"dagori":[9143,2,94926,383814],"dagobadi":[31216],"dag":[47470],"dageni":[168223,13687],"dagokali":[412293,7250,2,3444,69,122],"dage":[424116],"dagokja":[452987]};

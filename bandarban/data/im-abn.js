@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:abn"]={"abng":[43449,130535,4,46606,36229],"abngking":[112982],"abngsing":[129983,435,99,2,28960,10263],"abngki":[131272]};

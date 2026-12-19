@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imn"]={"imng":[67886,101,100246,12922],"imngpru":[284538]};

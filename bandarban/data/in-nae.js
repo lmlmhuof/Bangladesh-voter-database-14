@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nae"]={"naesing":[6246,124246],"nae":[17733],"naeki":[110793,32528],"naekri":[172126]};

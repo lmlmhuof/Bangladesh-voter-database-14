@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:keo"]={"keoyang":[19161],"keola":[129424,47681],"keoya":[230345]};

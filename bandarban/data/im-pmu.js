@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pmu"]={"pmuki":[1223,340,14303,2907,43,449],"pmuni":[1285],"pmugi":[4058]};

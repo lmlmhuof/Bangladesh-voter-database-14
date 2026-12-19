@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sif"]={"sifot":[187394,247544],"siful":[210128,158852],"sif":[240966],"sifar":[268873],"sifat":[432073],"sifu":[472116]};

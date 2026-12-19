@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adn"]={"adng":[246346,80,144,93,3976]};

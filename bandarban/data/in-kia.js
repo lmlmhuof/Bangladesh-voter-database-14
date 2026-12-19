@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kia"]={"kia":[22950,30576],"kiasing":[114623,34116,126861],"kiapru":[129126,116279]};

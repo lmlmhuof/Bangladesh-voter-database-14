@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gut"]={"gutorang":[5764],"gutrimoni":[21458,215640,16,139,58,43114,22,68,890,384],"gutiram":[115135,13,72,11497,13973],"gut":[147630],"gutomuni":[233240,5159],"guta":[238073],"gutirang":[273664,3119,9154],"gutrimoti":[280452],"gutarang":[281629,116]};

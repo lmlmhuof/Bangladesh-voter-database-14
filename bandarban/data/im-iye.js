@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iye"]={"iyela":[4573],"iyeng":[4679,56121,98507],"iyesabung":[4779,2],"iyengsing":[5070],"iyenu":[37101,175477],"iyen":[49722,83139,289,18,370,115363,1740],"iyengnusing":[60120],"iyengma":[115922],"iyesing":[124967],"iyengso":[158552,73],"iyelasing":[181170,116],"iyengmasa":[219714],"iyengtil":[257585]};

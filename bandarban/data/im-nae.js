@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nae"]={"naeki":[111256,32],"naesing":[130848,65],"naekri":[235797,77],"naeung":[257657],"naeng":[266999]};

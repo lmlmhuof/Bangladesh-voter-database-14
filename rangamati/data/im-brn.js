@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:brn"]={"brngbi":[222731,17431]};

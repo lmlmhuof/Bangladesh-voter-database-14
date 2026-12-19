@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:psu"]={"psuima":[193985,686]};

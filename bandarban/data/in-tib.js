@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tib"]={"tibol":[6390],"tibi":[16788],"tibay":[149946],"tibu":[241496],"tibamon":[257927]};

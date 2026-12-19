@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pum"]={"pumopau":[125770],"pumesing":[179983,1465,11933,181569,2552],"pumase":[180140,201329],"pumng":[180741,694,14584],"pumasing":[185320],"pumangu":[194780],"pumpa":[243868],"pumud":[261970],"pumpika":[363302],"pumngsing":[374892],"pume":[379342],"pumaong":[386006],"pumasang":[386604],"pumrau":[416528],"pumitria":[416758]};

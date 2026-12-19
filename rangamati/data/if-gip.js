@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gip"]={"gipu":[376030,10,289,61]};

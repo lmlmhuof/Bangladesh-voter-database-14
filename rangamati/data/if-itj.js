@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itj"]={"itjuka":[4445,75839,163117,148883,20719,728],"itjaka":[13560],"itjuksja":[96185],"itjak":[243256],"itjoksja":[358445],"itjuhj":[415605],"itjukja":[423410],"itj":[482910]};

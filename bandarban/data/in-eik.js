@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eik"]={"eikan":[228806],"eikoyonu":[228978],"eikingu":[229074],"eiko":[274959]};

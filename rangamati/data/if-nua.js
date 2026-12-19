@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nua"]={"nua":[10413,210741,27830],"nuaong":[208217,40693,6889],"nuapru":[221094,27261]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dim"]={"diman":[10746,43185,14065],"dimand":[32042],"dimpa":[55830],"dimetri":[79618],"dimala":[88476],"dimbolota":[134827],"dimin":[149495],"dimant":[159144,346,6103],"dimenrt":[201299],"dimej":[398926],"dimiti":[416738],"dimpu":[444168],"dimoy":[459324],"dimita":[483011]};

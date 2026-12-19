@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usn"]={"usnini":[48290],"usni":[48306],"usno":[144643],"usn":[355757],"usng":[374507,12783]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hes"]={"hesam":[74870,6752],"hesab":[84902],"hesen":[115650,18592],"hesomot":[153885],"heson":[179822],"hesing":[230936]};

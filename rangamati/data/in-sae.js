@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sae"]={"saenung":[370476],"saenu":[375892],"saesing":[377421],"saemng":[377459]};

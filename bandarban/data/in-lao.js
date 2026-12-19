@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lao"]={"laorung":[1244],"laolung":[8183],"laoni":[10041,167706],"laong":[10185,115949,24027,30593,106455],"lao":[133365,113154,30612],"laoya":[158235],"laoyang":[184309,73351],"laongri":[186088],"laomng":[202821],"laome":[202884],"laongsing":[211954],"laopoliyan":[268661],"laoyan":[276037],"laoke":[278627],"laoli":[285633]};

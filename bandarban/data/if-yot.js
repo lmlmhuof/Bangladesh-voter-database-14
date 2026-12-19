@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yot"]={"yotoyen":[259477],"yotel":[269584],"yotaling":[274400]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yor"]={"yoreng":[49842,108276],"yoring":[247975],"yoram":[250477,482]};

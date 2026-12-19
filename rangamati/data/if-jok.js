@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jok"]={"joksonje":[55394],"jokari":[57345],"jokola":[57398],"jokumiya":[69605],"joku":[78933,1,11,37,255378,12985,184],"jokumar":[98755],"joksa":[98865,32011,30620,6442,181,111,4,227353],"jokup":[131998],"jokum":[141782,72],"jokir":[269194],"jokul":[271124],"jokoriya":[426536],"jokokum":[461232],"joktar":[465571]};

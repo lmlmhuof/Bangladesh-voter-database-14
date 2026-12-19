@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koa"]={"koa":[17099,224591,698,2139,26672],"koamng":[19469,225825],"koasing":[84991,153215],"koasan":[278553]};

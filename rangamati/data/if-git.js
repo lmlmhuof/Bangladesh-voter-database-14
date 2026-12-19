@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:git"]={"githoyaupru":[129873],"gitimoy":[130719,264262],"gitendr":[158029],"gitng":[180922],"giti":[180989,156465],"gitosondr":[195176],"gita":[197067,3,3901,40634,143363],"gitula":[203275,210597,78],"gitj":[233313],"git":[326691,60806],"gitiraj":[364438]};

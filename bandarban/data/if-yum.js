@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yum"]={"yumodi":[177682],"yumoyam":[272358],"yum":[285166,227,160]};

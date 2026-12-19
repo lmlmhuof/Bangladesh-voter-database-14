@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gji"]={"gji":[27934,236600],"gjima":[230156,1,12,3430,263,1490],"gjipru":[275995]};

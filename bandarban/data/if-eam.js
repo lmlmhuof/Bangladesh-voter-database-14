@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eam"]={"eamng":[132463,157]};

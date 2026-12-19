@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nha"]={"nhanga":[22795],"nhang":[24247,218592,24,181,4],"nhangba":[24272],"nhangusing":[32167],"nhangji":[52766],"nha":[242173,628],"nhasosing":[242791,55],"nhasou":[242800,28],"nhasikoy":[242931],"nhangbeng":[242971],"nhangsou":[243316]};

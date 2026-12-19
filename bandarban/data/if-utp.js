@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utp"]={"utpologos":[64805],"utpon":[230519,2],"utponosan":[230572],"utpol":[271875]};

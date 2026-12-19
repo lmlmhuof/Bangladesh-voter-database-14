@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lei"]={"leikja":[131287],"lei":[131790,110904,49731,96295,33432],"leibres":[388444,90]};

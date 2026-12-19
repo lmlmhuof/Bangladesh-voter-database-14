@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seg"]={"segeya":[116405,27795,16310,921,2,102,70,2,1544],"segasegja":[161556],"segeye":[163030],"segeiya":[168233],"segere":[197701,42913],"segara":[385260],"segjopru":[386125]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kse"]={"ksetri":[58536,182269,158986],"ksetria":[118830],"ksedekobi":[127679],"ksetripoti":[170934,28233,18,1752,253953],"ksema":[201341,69409,7075,549,102,33601,33410,8369,32,104500,24691],"ksemapru":[248527],"ksemadebi":[278249,42,228],"ksetripudi":[399661],"ksemesori":[492719]};

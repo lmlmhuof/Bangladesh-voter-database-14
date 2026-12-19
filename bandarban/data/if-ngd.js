@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngd"]={"ngde":[5471],"ngdi":[9400,180125,3693,54447,64,60],"ngdo":[44169],"ngdao":[44207],"ngdau":[236385],"ngdir":[238276,18906]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asn"]={"asng":[5513,1527,126967,85547,4],"asni":[6324],"asngka":[52344,178507],"asngya":[95155],"asngmng":[96572,33018]};

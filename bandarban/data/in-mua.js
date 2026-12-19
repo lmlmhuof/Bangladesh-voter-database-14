@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mua"]={"muaong":[131382],"muari":[205421],"muati":[246810],"mua":[255625]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kje"]={"kjela":[102140],"kjeyasangu":[196170],"kjeimau":[196927,2,17],"kjeyamasing":[374294],"kjeoyasangu":[377121],"kjeinupru":[377395,116],"kjeimopru":[380505],"kjenati":[383369]};

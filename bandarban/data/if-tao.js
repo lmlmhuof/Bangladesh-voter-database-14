@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tao"]={"tao":[8376],"taola":[44538],"taor":[79544],"taoma":[95629],"taokula":[226696],"taong":[244132,428,11,2,1,1,143],"taokeha":[278009],"taojung":[287867]};

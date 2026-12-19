@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eia"]={"eiasa":[231942]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fut"]={"futulini":[17479],"futeja":[43032,195722],"futi":[92430,18496,116182,113773],"fut":[99411],"futu":[183753],"futur":[279124],"futik":[401600]};

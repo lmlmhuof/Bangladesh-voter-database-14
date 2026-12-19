@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:paf"]={"pafong":[25373,204532],"pafau":[123084],"paf":[229879,12,10090,48704]};

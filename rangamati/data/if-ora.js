@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ora"]={"ora":[153108,88],"orang":[171620],"orasan":[198549],"orasa":[219463,5,57,233324,2446,117,79],"oranga":[386720],"orangja":[454369,3,37,361],"orakant":[476198]};

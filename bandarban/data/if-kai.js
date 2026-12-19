@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kai"]={"kai":[149379,4]};

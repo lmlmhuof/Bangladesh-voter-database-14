@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ugr"]={"ugr":[33812],"ugromoni":[64207,202257],"ugrapru":[124339],"ugrosen":[165261]};

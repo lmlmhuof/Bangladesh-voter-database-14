@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rij"]={"rijon":[1659,29],"riju":[70344],"rijuyan":[76501],"rijul":[87408],"rijngsing":[126668,16],"rijng":[193129],"rijah":[226418],"rija":[232529],"rijasondr":[232533],"rijaha":[236054],"rijang":[267208],"rijiha":[280416]};

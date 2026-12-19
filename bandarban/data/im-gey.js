@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gey"]={"geyangrung":[113900],"geyaru":[141315],"geyangmasing":[201387,31]};

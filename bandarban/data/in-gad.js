@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gad"]={"gaderung":[157022,101561,1413,20063,2138],"gadima":[275393]};

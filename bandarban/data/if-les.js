@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:les"]={"lesbor":[1378],"lesaong":[67839],"lesu":[78642,101397,99930],"lesur":[90710],"leson":[138496],"les":[234709],"lese":[244124,719,503],"lesao":[256606],"lesung":[259379],"lesi":[273037]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuy"]={"tuyar":[85171],"tuya":[92468,49609],"tuyaril":[131873,2,23385],"tuyangbi":[136922,11,2],"tuyang":[137134,3043,41773],"tuyangi":[140993],"tuyahiyar":[141778],"tuyasel":[142021],"tuyasiyal":[142193],"tuyela":[220730],"tuyobi":[234678],"tuyolog":[342997],"tuyanobi":[379403],"tuyenit":[405736]};

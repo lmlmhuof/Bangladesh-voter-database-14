@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nso"]={"nsosoyngu":[135733],"nsoma":[136697]};
